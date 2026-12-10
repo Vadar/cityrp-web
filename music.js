@@ -78,8 +78,9 @@
 			var going = s === 1 || s === 3;
 			if (w.p && !going) player.playVideo();
 			else if (!w.p && going) player.pauseVideo();
-		} else if (appliedId) {
-			player.stopVideo();
+		} else if (!w.id) {
+			error = 0;
+			if (appliedId) player.stopVideo();
 			appliedId = '';
 		}
 		player.setVolume(w.v);
