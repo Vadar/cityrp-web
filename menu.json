@@ -1,32 +1,134 @@
 {
   "version": 1,
   "music": [
-    { "id": "dSYu8FLVr_Y", "title": "Lemaitre - Closer" },
-    { "id": "0yBnIUX0QAE", "title": "Toploader - Dancing in the Moonlight" },
-    { "id": "aH5aq4V0Ywk", "title": "Jamie Berry ft. Octavia Rose - Delight" }
+    {
+      "id": "xN1WOlptE58",
+      "title": "Alan Walker - Dreamer [NCS Release]"
+    },
+    {
+      "id": "TW9d8vYrVFQ",
+      "title": "Elektronomia - Sky High [NCS Release]"
+    },
+    {
+      "id": "jK2aIUmmdP4",
+      "title": "Different Heaven & EH!DE - My Heart [NCS Release]"
+    },
+    {
+      "id": "I4zyeMxYvOg",
+      "title": "NIVIRO - Paranormal [NCS Release]"
+    },
+    {
+      "id": "3nQNiWdeH2Q",
+      "title": "Janji - Heroes Tonight (feat. Johnning) [NCS Release]"
+    },
+    {
+      "id": "x_OwcYTNbHs",
+      "title": "Jim Yosef - Firefly [NCS Release]"
+    },
+    {
+      "id": "XqKTHeiy4M8",
+      "title": "Crumb Pit - Down 2 Wait [NCS Release]"
+    },
+    {
+      "id": "K4DyBUG242c",
+      "title": "Cartoon, Jéja - On & On (feat. Daniel Levi) [NCS Release]"
+    },
+    {
+      "id": "J2X5mJ3HDYE",
+      "title": "DEAF KEV - Invincible [NCS Release]"
+    },
+    {
+      "id": "Lq2UrnDsI_s",
+      "title": "Laszlo - Fall To Light [NCS Release]"
+    },
+    {
+      "id": "S19UcWdOA-I",
+      "title": "Lost Sky - Fearless pt.II (feat. Chris Linton) [NCS Release]"
+    },
+    {
+      "id": "p7ZsBPK656s",
+      "title": "Disfigure - Blank [NCS Release]"
+    },
+    {
+      "id": "yJg-Y5byMMw",
+      "title": "Warriyo - Mortals (feat. Laura Brehm) [NCS Release]"
+    },
+    {
+      "id": "__CRWE-L45k",
+      "title": "Electro-Light - Symbolism [NCS Release]"
+    }
   ],
   "backgrounds": [
     "img/bg/placeholder_01.png",
     "img/bg/placeholder_02.png"
   ],
   "tips": [
-    { "category": "Basics", "text": "Press F1 to open the menu: jobs, commands, settings and your characters." },
-    { "category": "Basics", "text": "Your HUD can be hidden or scaled in Settings if you want a cleaner view." },
-    { "category": "Money", "text": "Wages arrive on payday, so staying on a job keeps your cash coming." },
-    { "category": "Money", "text": "Cash can be taken from you; keep spare money in the bank." },
-    { "category": "Jobs", "text": "Some jobs need hours played first. The Jobs tab shows what each one asks." },
-    { "category": "Jobs", "text": "Wearing your job's uniform shows others what you do." },
-    { "category": "Law", "text": "Police can check plates and look up records, so drive with care." },
-    { "category": "Law", "text": "Dying resets your memory of that life. Do not return to get revenge." },
-    { "category": "Cars", "text": "Lock your car when you leave it, or someone else may drive it away." },
-    { "category": "Cars", "text": "Taxis and tow trucks are player jobs: call one instead of walking." },
-    { "category": "Items", "text": "Hold the item key to see your inventory, and bind favourites to a key." },
-    { "category": "Items", "text": "Gathering and crafting turn raw materials into things you can sell." },
-    { "category": "Chat", "text": "Say it in character in local chat; use out-of-character chat only when you must." },
-    { "category": "Chat", "text": "Your phone can call, text and look up numbers in the white pages." },
-    { "category": "Help", "text": "Stuck or hurt? Type @ followed by your question to reach a staff member." }
+    {
+      "category": "Basics",
+      "text": "Press F1 to open the menu: jobs, commands, settings and your characters."
+    },
+    {
+      "category": "Basics",
+      "text": "Your HUD can be hidden or scaled in Settings if you want a cleaner view."
+    },
+    {
+      "category": "Money",
+      "text": "Wages arrive on payday, so staying on a job keeps your cash coming."
+    },
+    {
+      "category": "Money",
+      "text": "Cash can be taken from you; keep spare money in the bank."
+    },
+    {
+      "category": "Jobs",
+      "text": "Some jobs need hours played first. The Jobs tab shows what each one asks."
+    },
+    {
+      "category": "Jobs",
+      "text": "Wearing your job's uniform shows others what you do."
+    },
+    {
+      "category": "Law",
+      "text": "Police can check plates and look up records, so drive with care."
+    },
+    {
+      "category": "Law",
+      "text": "Dying resets your memory of that life. Do not return to get revenge."
+    },
+    {
+      "category": "Cars",
+      "text": "Lock your car when you leave it, or someone else may drive it away."
+    },
+    {
+      "category": "Cars",
+      "text": "Taxis and tow trucks are player jobs: call one instead of walking."
+    },
+    {
+      "category": "Items",
+      "text": "Hold the item key to see your inventory, and bind favourites to a key."
+    },
+    {
+      "category": "Items",
+      "text": "Gathering and crafting turn raw materials into things you can sell."
+    },
+    {
+      "category": "Chat",
+      "text": "Say it in character in local chat; use out-of-character chat only when you must."
+    },
+    {
+      "category": "Chat",
+      "text": "Your phone can call, text and look up numbers in the white pages."
+    },
+    {
+      "category": "Help",
+      "text": "Stuck or hurt? Type @ followed by your question to reach a staff member."
+    }
   ],
   "announcements": [
-    { "text": "Closed beta: thank you for testing. Report anything odd to a staff member in game.", "date": "2026-12-10", "important": false }
+    {
+      "text": "Closed beta: thank you for testing. Report anything odd to a staff member in game.",
+      "date": "2026-12-10",
+      "important": false
+    }
   ]
 }
