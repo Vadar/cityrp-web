@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "music": [
+    { "id": "dSYu8FLVr_Y", "title": "Lemaitre - Closer" },
+    { "id": "0yBnIUX0QAE", "title": "Toploader - Dancing in the Moonlight" },
+    { "id": "aH5aq4V0Ywk", "title": "Jamie Berry ft. Octavia Rose - Delight" }
+  ],
+  "backgrounds": [
+    "img/bg/placeholder_01.png",
+    "img/bg/placeholder_02.png"
+  ],
+  "tips": [
+    { "category": "Basics", "text": "Press F1 to open the menu: jobs, commands, settings and your characters." },
+    { "category": "Basics", "text": "Your HUD can be hidden or scaled in Settings if you want a cleaner view." },
+    { "category": "Money", "text": "Wages arrive on payday, so staying on a job keeps your cash coming." },
+    { "category": "Money", "text": "Cash can be taken from you; keep spare money in the bank." },
+    { "category": "Jobs", "text": "Some jobs need hours played first. The Jobs tab shows what each one asks." },
+    { "category": "Jobs", "text": "Wearing your job's uniform shows others what you do." },
+    { "category": "Law", "text": "Police can check plates and look up records, so drive with care." },
+    { "category": "Law", "text": "Dying resets your memory of that life. Do not return to get revenge." },
+    { "category": "Cars", "text": "Lock your car when you leave it, or someone else may drive it away." },
+    { "category": "Cars", "text": "Taxis and tow trucks are player jobs: call one instead of walking." },
+    { "category": "Items", "text": "Hold the item key to see your inventory, and bind favourites to a key." },
+    { "category": "Items", "text": "Gathering and crafting turn raw materials into things you can sell." },
+    { "category": "Chat", "text": "Say it in character in local chat; use out-of-character chat only when you must." },
+    { "category": "Chat", "text": "Your phone can call, text and look up numbers in the white pages." },
+    { "category": "Help", "text": "Stuck or hurt? Type @ followed by your question to reach a staff member." }
+  ],
+  "announcements": [
+    { "text": "Closed beta: thank you for testing. Report anything odd to a staff member in game.", "date": "2026-12-10", "important": false }
+  ]
+}

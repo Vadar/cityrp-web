@@ -1,0 +1,64 @@
+{
+  "updates": [
+    {
+      "badge": "NEW",
+      "text": "Web-fetched menu content and a hidden music surface with native controls",
+      "date": "2026-12-10"
+    },
+    {
+      "badge": "NEW",
+      "text": "Core rules for web menu content and the hidden music page protocol",
+      "date": "2026-12-10"
+    },
+    {
+      "badge": "FIX",
+      "text": "Restore the maps submodule link the menu merge dropped (b8b89046)",
+      "date": "2026-12-07"
+    },
+    {
+      "badge": "NEW",
+      "text": "Main menu scene, loading screen, music player, updates card, menu scene guards",
+      "date": "2026-12-07"
+    },
+    {
+      "badge": "NEW",
+      "text": "!menumusic host switch, updates feed generator, menu scene project settings",
+      "date": "2026-12-07"
+    },
+    {
+      "badge": "NEW",
+      "text": "Core rules and tests for menu music, updates feed and loading hints",
+      "date": "2026-12-07"
+    },
+    {
+      "badge": "NEW",
+      "text": "Refuse any web address by its suffix in names, door names and phone texts",
+      "date": "2026-12-07"
+    },
+    {
+      "badge": "FIX",
+      "text": "Ambulance reach on the van's collider; bag spawns flat and off walls",
+      "date": "2026-12-07"
+    },
+    {
+      "badge": "FIX",
+      "text": "No false 'unknown definition' warning from a refused deploy's body; fleet-wide item resolution test",
+      "date": "2026-12-07"
+    },
+    {
+      "badge": "FIX",
+      "text": "Cancel on the switch card replaces the stale warning notice",
+      "date": "2026-12-07"
+    },
+    {
+      "badge": "FIX",
+      "text": "Security review of (M1, L2): Cancel never looks like it stops a channel",
+      "date": "2026-12-07"
+    },
+    {
+      "badge": "FIX",
+      "text": "A client asks for host data only with a loaded character",
+      "date": "2026-12-07"
+    }
+  ]
+}
